@@ -1,12 +1,14 @@
 + AI channel filter
 + Add to queue
 + Ambient mode
++ Android Auto parked app mode
 + App refresh rate
 + Ask flyout menu
 + Autoplay control
 + Bypass image region restrictions
 + Bypass link redirects
 + Captions
++ Casting
 + Change form factor
 + Change header
 + Change picture-in-picture actions
@@ -14,6 +16,7 @@
 + Channel search
 + Channel whitelist
 + Check watch history domain name resolution
++ Comment search
 + Copy text
 + Copy video link
 + Custom branding
@@ -38,6 +41,7 @@
 + Double tap to seek
 + Download post images
 + Downloads
++ Enable Shorts scrolling in incognito
 + Enable debugging
 + Exit fullscreen mode
 + Feed card layout
@@ -48,6 +52,8 @@
 + Force original audio
 + Fullscreen playlist panel
 + Fullscreen video scale
++ Ghost mode
++ Glass menus
 + Hide Shorts components
 + Hide ads
 + Hide autoplay preview
@@ -62,6 +68,7 @@
 + Hide status bar
 + Hide timestamp
 + Hide video action buttons
++ Hold gesture
 + Loop count
 + Loop video
 + Media notification controls
@@ -73,6 +80,7 @@
 + Open Shorts in regular player
 + Open channel of live avatar
 + Open links externally
++ Open post images in fullscreen
 + Open system share sheet
 + Open videos fullscreen
 + Override YouTube Music buttons
@@ -84,22 +92,25 @@
 + Player icon style
 + Playlist button
 + Playlist improvements
++ Playlist search
 + PoToken provider
 + Reload video
 + Remember live stream playback position
 + Remove background playback restrictions
 + Remove viewer discretion dialog
++ Replay slower button
 + Restore original titles
 + Return YouTube Dislike
++ Return YouTube Username
++ Reverse playlist autoplay
 + Sanitize sharing links
 + Save to Watch later
-+ Search comments
 + Seekbar
 + Series tracking
 + Settings menu filter
++ Shorts action buttons
 + Shorts autoplay
 + Shorts icon style
-+ Skip live Shorts
 + Skip silence
 + Snackbar
 + SponsorBlock
@@ -110,7 +121,9 @@
 + Theme
 + Translate live chat
 + Translate posts
++ Ungroup notifications
 + Video delay
++ Video effects
 + Video quality
 + Voice over translation
 + Wide search bar
@@ -119,5 +132,6 @@
 - Disable Play Store updates
 - GmsCore support
 - Network proxy
+- Open shared links
 - Override certificate pinning
 - Spoof signature
