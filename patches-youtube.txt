@@ -71,6 +71,7 @@
 + Hold gesture
 + Loop count
 + Loop video
++ Mark as watched
 + Media notification controls
 + Miniplayer
 + Mute button
