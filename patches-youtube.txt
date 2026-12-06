@@ -108,6 +108,7 @@
 + Save to Watch later
 + Seekbar
 + Series tracking
++ Settings assistant
 + Settings menu filter
 + Shorts action buttons
 + Shorts autoplay
