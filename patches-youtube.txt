@@ -34,6 +34,7 @@
 + Disable layout updates
 + Disable player popup panels
 + Disable playlist autoplay
++ Disable post history
 + Disable rolling number animations
 + Disable scrolling speed limit
 + Disable sign in to TV popup
@@ -124,6 +125,7 @@
 + Translate live chat
 + Translate posts
 + Ungroup notifications
++ Video bookmarks
 + Video delay
 + Video effects
 + Video quality
