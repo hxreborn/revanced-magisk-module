@@ -22,6 +22,7 @@
 + Custom branding
 + Custom font
 + Custom player overlay opacity
++ Daily video limit
 + DeArrow
 + Disable DRC audio
 + Disable QUIC protocol
