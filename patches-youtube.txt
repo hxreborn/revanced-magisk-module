@@ -40,6 +40,7 @@
 + Disable scrolling speed limit
 + Disable sign in to TV popup
 + Disable video codecs
++ Discord Rich Presence
 + Double tap to seek
 + Download post images
 + Downloads
@@ -94,6 +95,7 @@
 + Playback speed
 + Player icon style
 + Playlist button
++ Playlist cleanup
 + Playlist improvements
 + Playlist search
 + PoToken provider
