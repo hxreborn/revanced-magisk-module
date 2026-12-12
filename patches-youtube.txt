@@ -57,6 +57,7 @@
 + Fullscreen video scale
 + Ghost mode
 + Glass menus
++ Glass thumbnail badges
 + Hide Shorts components
 + Hide ads
 + Hide autoplay preview
