@@ -119,6 +119,7 @@
 + Shorts autoplay
 + Shorts icon style
 + Skip silence
++ Sleep timer button
 + Snackbar
 + SponsorBlock
 + Spoof app version
