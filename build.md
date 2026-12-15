@@ -1,28 +1,17 @@
 YouTube: 21.35.448  
 Patches: 138 applied, 8 not applied  
 Not applied: Change installer source, Clone app, Disable Play Store updates, GmsCore support, Network proxy, Open shared links, Override certificate pinning, Spoof signature  
-New, applied: Sleep timer button  
 
 > Requires Zygisk
   
-Patches: MorpheApp/patches-2.6.0-dev.13.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.13)
+Patches: MorpheApp/patches-2.6.1-dev.1.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.1-dev.1)
 
 CLI: MorpheApp/morphe-desktop-2.7.0-all.jar    
   
-## [2.6.0-dev.13](https://github.com/MorpheApp/morphe-patches/compare/v2.6.0-dev.12...v2.6.0-dev.13) (2026-12-13)
-
-### ✨ New Features
-
-* **YouTube Music - Open other music player links:** Add TIDAL music link support ([#6362](https://github.com/MorpheApp/morphe-patches/issues/6362)) ([43ee1c4](https://github.com/MorpheApp/morphe-patches/commit/43ee1c4e70cced17b578c3fc2cc1686ccb1a30ce))
-* **YouTube:** Add `Sleep timer button` patch, allow moving the player buttons in the old style ([#6359](https://github.com/MorpheApp/morphe-patches/issues/6359)) ([103fdbc](https://github.com/MorpheApp/morphe-patches/commit/103fdbc5273d84f44b9e822485b4fd1bc7c84480))
+## [2.6.1-dev.1](https://github.com/MorpheApp/morphe-patches/compare/v2.6.0...v2.6.1-dev.1) (2026-12-14)
 
 ### 🐛 Bug Fixes
 
-* **Settings:** Validate settings imports before applying them ([#6354](https://github.com/MorpheApp/morphe-patches/issues/6354)) ([1aa8051](https://github.com/MorpheApp/morphe-patches/commit/1aa80510b10cc6d68494235638bc946763eb21c0))
-* **YouTube - Hide status bar:** Empty bar above the top bars on 21.49+ when the window is kept below the status bar ([103ad6f](https://github.com/MorpheApp/morphe-patches/commit/103ad6f28916f1f3b2eefb5ee0e0ed0b4e143838))
-* **YouTube - Open channel of live avatar:** Live avatar of the channel bar of the watch page opens the live video ([852e447](https://github.com/MorpheApp/morphe-patches/commit/852e4476544aaaf33090e120634e019c2ae0a051))
-* **YouTube Music - Animated artwork:** Spotify Canvas appears on podcast episodes ([#6347](https://github.com/MorpheApp/morphe-patches/issues/6347)) ([18b0477](https://github.com/MorpheApp/morphe-patches/commit/18b0477a5d3141172537db3cefed6493031f5f5b))
-* **YouTube Music - Smart Downloads:** Do not save the next song's title on the previous song after a skip ([#6291](https://github.com/MorpheApp/morphe-patches/issues/6291)) ([551ae32](https://github.com/MorpheApp/morphe-patches/commit/551ae32cd9240249f9ae6c7aeaefd663131fcf43))
-* **YouTube:** App can crash when the element config enables RenderNext for elements styled with CSS ([8d12c51](https://github.com/MorpheApp/morphe-patches/commit/8d12c51a67fb59eaf1f0646d2a97c249dce441e4))
+* **YouTube:** RenderNext support ([#6375](https://github.com/MorpheApp/morphe-patches/issues/6375)) ([23c1f0d](https://github.com/MorpheApp/morphe-patches/commit/23c1f0d31f22b632e98b0c6dd5a38f58ea697d2e))
 
