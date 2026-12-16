@@ -65,6 +65,7 @@
 + Hide end screen suggested video
 + Hide info cards
 + Hide layout components
++ Hide music playlists
 + Hide player flyout menu components
 + Hide player overlay buttons
 + Hide related video overlay
