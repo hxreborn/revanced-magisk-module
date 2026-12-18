@@ -75,6 +75,7 @@
 + Hide timestamp
 + Hide video action buttons
 + Hold gesture
++ Keyboard shortcuts
 + Loop count
 + Loop video
 + Mark as watched
@@ -107,6 +108,7 @@
 + Remove background playback restrictions
 + Remove viewer discretion dialog
 + Replay slower button
++ Restore home feed
 + Restore original titles
 + Return YouTube Dislike
 + Return YouTube Username
