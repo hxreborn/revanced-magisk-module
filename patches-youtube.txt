@@ -50,7 +50,6 @@
 + Feed card layout
 + Feed video actions
 + Feed view count
-+ Force RenderNext
 + Force animations
 + Force fullscreen landscape
 + Force original audio
