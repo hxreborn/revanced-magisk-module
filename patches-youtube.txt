@@ -109,6 +109,7 @@
 + Remove viewer discretion dialog
 + Replay slower button
 + Restore home feed
++ Restore old YouTube font
 + Restore original titles
 + Return YouTube Dislike
 + Return YouTube Username
