@@ -76,6 +76,7 @@
 + Hide video action buttons
 + Hold gesture
 + Keyboard shortcuts
++ Liquid glass
 + Loop count
 + Loop video
 + Mark as watched
@@ -102,7 +103,6 @@
 + Playlist cleanup
 + Playlist improvements
 + Playlist search
-+ PoToken provider
 + Reload video
 + Remember live stream playback position
 + Remove background playback restrictions
@@ -148,4 +148,5 @@
 - Network proxy
 - Open shared links
 - Override certificate pinning
+- Shorts seekbar position
 - Spoof signature

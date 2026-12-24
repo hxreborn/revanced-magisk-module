@@ -1,59 +1,38 @@
 YouTube: 21.35.448  
-Patches: 143 applied, 8 not applied  
-Not applied: Change installer source, Clone app, Disable Play Store updates, GmsCore support, Network proxy, Open shared links, Override certificate pinning, Spoof signature  
-New, applied: Restore old YouTube font  
+Patches: 143 applied, 9 not applied  
+Not applied: Change installer source, Clone app, Disable Play Store updates, GmsCore support, Network proxy, Open shared links, Override certificate pinning, Shorts seekbar position, Spoof signature  
+New, applied: Liquid glass  
+New, not applied: Shorts seekbar position  
+Removed: PoToken provider  
 
 > Requires Zygisk
   
-Patches: MorpheApp/patches-2.8.0-dev.2.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.2)
+Patches: MorpheApp/patches-2.8.0-dev.5.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0-dev.5)
 
 CLI: MorpheApp/morphe-desktop-2.8.0-all.jar    
   
-## [2.8.0-dev.2](https://github.com/MorpheApp/morphe-patches/compare/v2.8.0-dev.1...v2.8.0-dev.2) (2026-12-23)
+## [2.8.0-dev.5](https://github.com/MorpheApp/morphe-patches/compare/v2.8.0-dev.4...v2.8.0-dev.5) (2026-12-24)
 
 ### ✨ New Features
 
-* **Reddit - Customize post layout:** Add option to hide the menu button of posts in the feeds ([#6900](https://github.com/MorpheApp/morphe-patches/issues/6900)) ([9a6a3dd](https://github.com/MorpheApp/morphe-patches/commit/9a6a3dd65e47f651273faa0d5397c33f3ad0e8a7))
-* **Reddit:** Add `Hide search bar logo` patch ([#6935](https://github.com/MorpheApp/morphe-patches/issues/6935)) ([28d71b1](https://github.com/MorpheApp/morphe-patches/commit/28d71b1e60618c31df500bcf5a1d8b792e39d772))
-* **YouTube - Captions:** Hide captions while dragging down in fullscreen ([#6901](https://github.com/MorpheApp/morphe-patches/issues/6901)) ([67d9495](https://github.com/MorpheApp/morphe-patches/commit/67d94955a2603814ec1301fcb74df605ac2ce948))
-* **YouTube - Force animations:** Move the seekbar progress of the Shorts player continuously ([206bdae](https://github.com/MorpheApp/morphe-patches/commit/206bdae575959d4640a3463b8966adc37fd641db))
-* **YouTube - Navigation bar:** Add an option to move You to the toolbar ([#6906](https://github.com/MorpheApp/morphe-patches/issues/6906)) ([86a470b](https://github.com/MorpheApp/morphe-patches/commit/86a470b8bec2d4e225cd1bd0a94fbd89f7774ef9))
-* **YouTube:** Add `Restore old YouTube font` patch ([#6855](https://github.com/MorpheApp/morphe-patches/issues/6855)) ([a51a655](https://github.com/MorpheApp/morphe-patches/commit/a51a655cefee2c051b8825bbbee87fd28f0a3e12))
+* **GmsCore support:** Use Morphe MicroG 8.0 with package name `app.morphe.android.gms` ([#6876](https://github.com/MorpheApp/morphe-patches/issues/6876)) ([47f83cc](https://github.com/MorpheApp/morphe-patches/commit/47f83cc11a2c705e865eeef4ee561a03b3c2a1e1))
+* **YouTube / YouTube Music - Spoof video streams:** Add "Morphe MicroG stream spoofing" ([#7017](https://github.com/MorpheApp/morphe-patches/issues/7017)) ([b897132](https://github.com/MorpheApp/morphe-patches/commit/b897132f7299056e562aa581f3b7486edf534f3d))
 
 ### 🐛 Bug Fixes
 
-* Do not crash on Android 10 if a screen reader reads a sortable list ([72cb536](https://github.com/MorpheApp/morphe-patches/commit/72cb5366643b6086ab16da36c1d02af0c2020bf8))
-* Do not show binary PetitLyrics line timings as lyrics text ([256b3bc](https://github.com/MorpheApp/morphe-patches/commit/256b3bcffd14f28b116e52d3a66f15bae5de51a0))
-* Hide both filter bars of the related videos ([51d2534](https://github.com/MorpheApp/morphe-patches/commit/51d2534ef921f74349844d499a7add3f579365fe))
-* Keep the romanization of a TTML song after a line without one ([a475532](https://github.com/MorpheApp/morphe-patches/commit/a4755323ebf1e9129b9e04d18c40e3abdde470f6))
-* Remove all formatting of bold and italic post text in the Reddit feed ([d8dae8d](https://github.com/MorpheApp/morphe-patches/commit/d8dae8d2f6fc533820fc8fc4cac718ec7ddd5e42))
-* Show Jam failures that have no message ([d79404c](https://github.com/MorpheApp/morphe-patches/commit/d79404c3a1cd2e3cf2d2252bb2b5c5d8b80dbbc0))
-* **Theme:** Some icons, tabs and texts keep the color of the app with a custom text color ([d7f9032](https://github.com/MorpheApp/morphe-patches/commit/d7f90320991e60640159b94dadb05ec3cc555b41))
-* **YouTube - Change start page:** The navigation button of the start page does nothing while Home is open, the first time the app is opened ([518efb7](https://github.com/MorpheApp/morphe-patches/commit/518efb79d45ef6445f85a9b77e4eb7882c5cadec))
-* **YouTube - Custom filter:** Components inside elements drawn with RenderNext are not hidden ([#4367](https://github.com/MorpheApp/morphe-patches/issues/4367)) ([1a39283](https://github.com/MorpheApp/morphe-patches/commit/1a39283c014f708050c120d7abc0cef79cfcd323))
-* **YouTube - Disable auto feed refresh:** Comments of posts do not open after going back to Home ([#6713](https://github.com/MorpheApp/morphe-patches/issues/6713)) ([460d57e](https://github.com/MorpheApp/morphe-patches/commit/460d57ea2813055320e0cedea47e543a547be432))
-* **YouTube - Disable auto feed refresh:** The subscribed channels stay in the toolbar of the other tabs ([#6424](https://github.com/MorpheApp/morphe-patches/issues/6424)) ([6479932](https://github.com/MorpheApp/morphe-patches/commit/6479932f8405d833baf1e77fe1158ff25da2cce0))
-* **YouTube - Downloads:** Videos added to a downloaded playlist are never downloaded and stay on "Waiting to download" ([#6923](https://github.com/MorpheApp/morphe-patches/issues/6923)) ([7f6ef12](https://github.com/MorpheApp/morphe-patches/commit/7f6ef12acb6b582a5b8c5ea92c60154d62d1a947))
-* **YouTube - Downloads:** Videos added to a saved playlist are not downloaded when the playlist is downloaded again ([#6563](https://github.com/MorpheApp/morphe-patches/issues/6563)) ([9aa7d22](https://github.com/MorpheApp/morphe-patches/commit/9aa7d22ee59a34a0396166b94d3eeb6a18448f29))
-* **YouTube - Hide layout components:** "Hide Posts menu" does not hide the Posts item in the More tab of Home ([58212c7](https://github.com/MorpheApp/morphe-patches/commit/58212c781096d01a04d0464c6f7a33fbe2d71402))
-* **YouTube - Hide layout components:** "Hide preview comment" does not hide the preview comment for some accounts ([#6911](https://github.com/MorpheApp/morphe-patches/issues/6911)) ([b441993](https://github.com/MorpheApp/morphe-patches/commit/b441993c9027e194335c92b5a210b311dedf3d45))
-* **YouTube - Hide layout components:** "Hide view count" does not hide the view count below the video title and in the description ([#6833](https://github.com/MorpheApp/morphe-patches/issues/6833)) ([65896ce](https://github.com/MorpheApp/morphe-patches/commit/65896ce0d4261a1b496b14febd8dfc3e092e9ac9))
-* **YouTube - Hide Shorts components:** Join button, product stickers, info panels and paid promotion labels are not hidden with RenderNext ([#6936](https://github.com/MorpheApp/morphe-patches/issues/6936)) ([fb15197](https://github.com/MorpheApp/morphe-patches/commit/fb151977e4544eb14f82e73e9070056cca04734a))
-* **YouTube - Hide Shorts components:** Sound label of trending sounds is not hidden ([b094f31](https://github.com/MorpheApp/morphe-patches/commit/b094f31225917b9aebb3b32208efe510b068bb35))
-* **YouTube - Hide status bar:** Page headers show above the top bar on devices with a display cutout ([#6766](https://github.com/MorpheApp/morphe-patches/issues/6766)) ([aa38490](https://github.com/MorpheApp/morphe-patches/commit/aa38490d600d02aacfa7a62db7874ccf23551d2a))
-* **YouTube - Navigation bar:** Last video of a playlist is under the glass navigation bar ([#6766](https://github.com/MorpheApp/morphe-patches/issues/6766)) ([d986b52](https://github.com/MorpheApp/morphe-patches/commit/d986b527b495c1e94999ff83334b25df98ec988b))
-* **YouTube - Shorts action buttons:** Buttons grow after liking a Short ([#6909](https://github.com/MorpheApp/morphe-patches/issues/6909)) ([6f07f12](https://github.com/MorpheApp/morphe-patches/commit/6f07f1245d90894343a3783f11351195540c94c0))
-* **YouTube - Shorts action buttons:** Download and clear screen buttons are missing in some Shorts, such as after swiping back to a Short ([#6870](https://github.com/MorpheApp/morphe-patches/issues/6870)) ([b225eda](https://github.com/MorpheApp/morphe-patches/commit/b225eda3a38326bfa4d7a30c889c7d5ce5794031))
-* **YouTube - Theme:** Buttons, backgrounds and thumbnail seekbars keep the color of the app with RenderNext ([2c2aef2](https://github.com/MorpheApp/morphe-patches/commit/2c2aef22819608bdb456deddf4641bb58ddd67e2))
-* **YouTube - Theme:** Cast icon of the feed menu does not use the text color after a video was opened ([#6914](https://github.com/MorpheApp/morphe-patches/issues/6914)) ([489e0aa](https://github.com/MorpheApp/morphe-patches/commit/489e0aab5713a06fa181f29c4a9b6b0fbd23a108))
-* **YouTube Music - Crossfade:** Find shuffle buttons in one layout pass ([#6858](https://github.com/MorpheApp/morphe-patches/issues/6858)) ([2bbb8ae](https://github.com/MorpheApp/morphe-patches/commit/2bbb8ae0153cd87fb126ffd477ac8a5b6aefeb07))
-* **YouTube Music - Crossfade:** Track picked on a watch fades over the seek duration ([#6903](https://github.com/MorpheApp/morphe-patches/issues/6903)) ([0386785](https://github.com/MorpheApp/morphe-patches/commit/038678529cab06cb766fedcca2cf3a546abec9f7))
-* **YouTube Music - Open other music player links:** Add patch root availability declaration ([#6872](https://github.com/MorpheApp/morphe-patches/issues/6872)) ([f6fefe1](https://github.com/MorpheApp/morphe-patches/commit/f6fefe102ed60bfe642758f8d8f825fd23b58be9))
-* **YouTube Music - Third-party lyrics:** Do not log errors for lyrics layouts that YouTube Music does not send ([#6940](https://github.com/MorpheApp/morphe-patches/issues/6940)) ([2b66adb](https://github.com/MorpheApp/morphe-patches/commit/2b66adbdb78c4580dbc217e7d90def405e91f05b))
-* **YouTube Music - Third-party lyrics:** Do not wait for the segments of skipped tracks ([#6902](https://github.com/MorpheApp/morphe-patches/issues/6902)) ([f095b99](https://github.com/MorpheApp/morphe-patches/commit/f095b99e7b8b54e1b68e2c811d9e0efafd8bd81a))
-* **YouTube Music - Third-party lyrics:** Find NetEase lyrics when the login is refused ([#6943](https://github.com/MorpheApp/morphe-patches/issues/6943)) ([2f801ac](https://github.com/MorpheApp/morphe-patches/commit/2f801ac9116c750a3768c9aceb8a83306f5d67fa))
-* **YouTube Music - Third-party lyrics:** mark instrumental and unavailable ([#6931](https://github.com/MorpheApp/morphe-patches/issues/6931)) ([561e004](https://github.com/MorpheApp/morphe-patches/commit/561e00400ee23036708bcbacb35e796103942d05))
-* **YouTube:** Hidden Shorts and videos leave empty cells in the grids, such as in the Subscriptions tab, with RenderNext ([#6878](https://github.com/MorpheApp/morphe-patches/issues/6878)) ([49ef8ab](https://github.com/MorpheApp/morphe-patches/commit/49ef8ab78ef9ba5712a1ab9b3ee87f0c74725fd2))
-* **YouTube:** Playback time of a Short is unknown if a link to it starts the app ([320d645](https://github.com/MorpheApp/morphe-patches/commit/320d645e7ca3d2c1f2d38fc3831fc348af239e1d))
+* **YouTube - AI channel filter:** Channel cannot be submitted if YouTube sends no details of the video ([#6177](https://github.com/MorpheApp/morphe-patches/issues/6177)) ([6e89bc0](https://github.com/MorpheApp/morphe-patches/commit/6e89bc0ea27c548a04cad0b958afe5953a9ca9c4))
+* **YouTube - Ambient mode:** Comment box does not follow the light after the comments of a feed card are opened ([5546a2b](https://github.com/MorpheApp/morphe-patches/commit/5546a2b9eaaf18292721d8a0b44ee3b87456faaf))
+* **YouTube - Captions:** Captions turn on for every video after updating ([#6913](https://github.com/MorpheApp/morphe-patches/issues/6913)) ([b7275c0](https://github.com/MorpheApp/morphe-patches/commit/b7275c0c822e700ec2d1b3a9557685a376a1a201))
+* **YouTube - Glass player controls:** Swipe controls overlay has no glass ([#7014](https://github.com/MorpheApp/morphe-patches/issues/7014)) ([bd60de1](https://github.com/MorpheApp/morphe-patches/commit/bd60de1694a4ac0ee7410b0a8c682e6884bd0b48))
+* **YouTube - Glass thumbnail badges:** Badges of Shorts are black while the Short does not play ([#7003](https://github.com/MorpheApp/morphe-patches/issues/7003)) ([4b0f58e](https://github.com/MorpheApp/morphe-patches/commit/4b0f58e751e284a8f309c87767479a442f8d63e2))
+* **YouTube - Glass thumbnail badges:** Corners of joined badges are wrong over videos and with liquid glass ([b605a58](https://github.com/MorpheApp/morphe-patches/commit/b605a589f26f71b7520b4db80e9a4ff944319212))
+* **YouTube - Glass thumbnail badges:** Time of the duration badge does not change and badges are empty while a video plays in the feed ([#6994](https://github.com/MorpheApp/morphe-patches/issues/6994)) ([577f2c9](https://github.com/MorpheApp/morphe-patches/commit/577f2c9ca34c5b8203367d901ae77ab767774937))
+* **YouTube - Hide Shorts components:** Double tap on the sound of a Short opens the page of the sound instead of liking ([#5641](https://github.com/MorpheApp/morphe-patches/issues/5641)) ([8b69b98](https://github.com/MorpheApp/morphe-patches/commit/8b69b98024ebec99b841394e5dc9918dfde0e349))
+* **YouTube - Miniplayer:** Default miniplayer pauses when it is dragged off screen with "Pause playback with horizontal drag" turned off ([#6995](https://github.com/MorpheApp/morphe-patches/issues/6995)) ([fc549a7](https://github.com/MorpheApp/morphe-patches/commit/fc549a772fa1204b3633db618c9ccd422de7b096))
+* **YouTube - Playback speed:** Video resumed after closing Shorts plays at the default Shorts speed, and a video opened from a Short at the speed of the previous video ([#7005](https://github.com/MorpheApp/morphe-patches/issues/7005)) ([3eda888](https://github.com/MorpheApp/morphe-patches/commit/3eda888259efcb86a8b034784c108d760b2770d4))
+* **YouTube - Restore original titles:** Large empty space below the Shorts of the Subscriptions tab with RenderNext ([#6878](https://github.com/MorpheApp/morphe-patches/issues/6878)) ([6cb809c](https://github.com/MorpheApp/morphe-patches/commit/6cb809c4bbcf33935723e1e200ce90cc99905d39))
+* **YouTube Music - Navigation bar:** Extension does not compile because of a missing method declaration ([#7010](https://github.com/MorpheApp/morphe-patches/issues/7010)) ([a196a29](https://github.com/MorpheApp/morphe-patches/commit/a196a296eda68f9d411e7b705a15781519177167))
+* **YouTube Music:** Search button disappearing from top bar ([4c97bd8](https://github.com/MorpheApp/morphe-patches/commit/4c97bd863fc2947b6ef3e25dbbcfe1110029f8e3))
+* **YouTube:** Buttons of the top bar are invisible with the light theme after leaving Shorts ([#7016](https://github.com/MorpheApp/morphe-patches/issues/7016)) ([f619ccf](https://github.com/MorpheApp/morphe-patches/commit/f619ccfa4398c101a09de11befd67d8e5f2118d7))
 
