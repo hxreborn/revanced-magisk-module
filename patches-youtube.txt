@@ -144,7 +144,7 @@
 - Change installer source
 - Clone app
 - Disable Play Store updates
-- GmsCore support
+- MicroG support
 - Network proxy
 - Open shared links
 - Override certificate pinning
