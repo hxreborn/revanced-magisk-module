@@ -132,6 +132,7 @@
 + Spoof video streams
 + Swipe controls
 + Theme
++ Translate comments
 + Translate live chat
 + Translate posts
 + Ungroup notifications
