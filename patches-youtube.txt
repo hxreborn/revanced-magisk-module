@@ -77,6 +77,7 @@
 + Hold gesture
 + Keyboard shortcuts
 + Liquid glass
++ Live stream calendar
 + Loop count
 + Loop video
 + Mark as watched
@@ -135,6 +136,7 @@
 + Translate comments
 + Translate live chat
 + Translate posts
++ Uncensor thumbnails
 + Ungroup notifications
 + Video bookmarks
 + Video delay
