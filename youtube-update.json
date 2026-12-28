@@ -1,6 +1,6 @@
 {
-  "version": "v21.40.166 (patches dev.3.mpp)",
-  "versionCode": 79,
-  "zipUrl": "https://github.com/hxreborn/revanced-magisk-module/releases/download/79/youtube-revanced-zygisk-module-v21.40.166-arm64-v8a.zip",
+  "version": "v21.40.166 (patches dev.4.mpp)",
+  "versionCode": 80,
+  "zipUrl": "https://github.com/hxreborn/revanced-magisk-module/releases/download/80/youtube-revanced-zygisk-module-v21.40.166-arm64-v8a.zip",
   "changelog": "https://raw.githubusercontent.com/hxreborn/revanced-magisk-module/update/build.md"
 }
