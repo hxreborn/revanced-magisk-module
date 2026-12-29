@@ -59,6 +59,7 @@
 + Glass menus
 + Glass player control buttons
 + Glass thumbnail badges
++ Glass top bar
 + Hide Shorts components
 + Hide ads
 + Hide autoplay preview
@@ -123,6 +124,7 @@
 + Settings menu filter
 + Shorts action buttons
 + Shorts autoplay
++ Shorts duration
 + Shorts icon style
 + Skip silence
 + Sleep timer button
