@@ -22,6 +22,7 @@
 + Custom branding
 + Custom font
 + Custom player overlay opacity
++ Customize feed video menu order
 + Daily video limit
 + DeArrow
 + Disable DRC audio
